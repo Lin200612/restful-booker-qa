@@ -23,7 +23,7 @@ pytest -m negative   # только негативные
 - [x] Первый баг-репорт
 - [x] Чек-лист
 - [x] Тест-кейсы
-- [ ] UI-тесты на Playwright
+- [x] UI-тесты на Playwright
 - [x] CI на GitHub Actions
 
 ## Найденные баги
