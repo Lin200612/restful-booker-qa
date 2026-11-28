@@ -16,9 +16,10 @@
 | 8 | DELETE /booking/{id} с авторизацией возвращает 201, бронь потом даёт 404 | ✔ | |
 | 9 | GET /booking/{несуществующий id} возвращает 404 | ✔ | |
 | 10 | POST /auth с неверным паролем не выдаёт токен и возвращает 401 | ✘ | Код 200, токена нет, BUG-001 |
-| 11 | Фильтры GET /booking?firstname=... | ☐ | |
-| 12 | Некорректные даты (checkout раньше checkin) | ☐ | |
+| 11 | Фильтр GET /booking?firstname=Ivan возвращает созданную бронь | ✔ | |
+| 12 | POST /booking с датой выезда раньше заезда возвращает 400 | ✘ | Код 200, бронь создана, BUG-003 |
 
 ## Найденные баги
 - [BUG-001: POST /auth с неверным паролем возвращает 200 OK](bug-001-auth-returns-200.md)
 - [BUG-002: POST /booking без обязательных полей возвращает 500](bug-002-create-booking-without-fields-returns-500.md)
+- [BUG-003: POST /booking принимает дату выезда раньше даты заезда](bug-003-create-booking-checkout-before-checkin.md)
