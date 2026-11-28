@@ -1,5 +1,5 @@
 # restful-booker-qa
-
+![API tests](https://github.com/Lin200612/restful-booker-qa/actions/workflows/tests.yml/badge.svg)
 Учебный QA-проект: тестирование публичного API [Restful-Booker](https://restful-booker.herokuapp.com/apidoc/index.html).
 
 ## Что внутри
@@ -24,7 +24,7 @@ pytest -m negative   # только негативные
 - [x] Чек-лист
 - [ ] Тест-кейсы
 - [ ] UI-тесты на Playwright
-- [ ] CI на GitHub Actions
+- [x] CI на GitHub Actions
 
 ## Найденные баги
 - [BUG-001: POST /auth с неверным паролем возвращает 200 OK](docs/bug-001-auth-returns-200.md)
