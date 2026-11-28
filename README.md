@@ -21,9 +21,12 @@ pytest -m negative   # только негативные
 - [x] API-автотесты: CRUD, авторизация, негативные сценарии
 - [x] Postman-коллекция с проверками
 - [x] Первый баг-репорт
-- [ ] Чек-лист и тест-кейсы
+- [x] Чек-лист
+- [ ] Тест-кейсы
 - [ ] UI-тесты на Playwright
 - [ ] CI на GitHub Actions
 
 ## Найденные баги
 - [BUG-001: POST /auth с неверным паролем возвращает 200 OK](docs/bug-001-auth-returns-200.md)
+- [BUG-002: POST /booking без обязательных полей возвращает 500](docs/bug-002-create-booking-without-fields-returns-500.md)
+- [BUG-003: POST /booking принимает дату выезда раньше даты заезда](docs/bug-003-create-booking-checkout-before-checkin.md)
